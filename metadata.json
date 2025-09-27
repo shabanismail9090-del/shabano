@@ -1,0 +1,5 @@
+{
+  "name": "Welding Quality Dashboard",
+  "description": "An application for entering and visualizing welding inspection data, featuring a dynamic dashboard to track total tests and welder performance based on defects.",
+  "requestFramePermissions": []
+}
